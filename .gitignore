@@ -1,3 +1,9 @@
+# Temporary generated JARs and extracted files
+/order-running.jar
+/running-order-check/
+
+# Local backup folders
+/payment-order-backup-*/
 # Maven generated files
 target/
 

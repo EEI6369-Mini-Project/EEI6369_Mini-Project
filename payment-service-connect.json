@@ -1,0 +1,16 @@
+{
+    "namespace":  "arn:aws:servicediscovery:ap-southeast-2:257291437210:namespace/ns-qoudoinwnkpbuswh",
+    "services":  [
+                     {
+                         "discoveryName":  "payment-service",
+                         "clientAliases":  [
+                                               {
+                                                   "dnsName":  "payment-service",
+                                                   "port":  8084
+                                               }
+                                           ],
+                         "portName":  "payment-service-8084"
+                     }
+                 ],
+    "enabled":  true
+}

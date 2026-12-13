@@ -1,5 +1,4 @@
-
-services:
+﻿services:
 
   user-service:
     image: luxeretail-user
@@ -20,6 +19,7 @@ services:
     container_name: luxeretail-order
     environment:
       INVENTORY_SERVICE_URL: http://inventory-service:8082/api/v1/inventory
+      INTERNAL_API_TOKEN: ${INTERNAL_API_TOKEN:?Internal token is required}
     expose:
       - "8083"
     depends_on:
@@ -29,8 +29,13 @@ services:
   payment-service:
     image: luxeretail-payment
     container_name: luxeretail-payment
+    environment:
+      ORDER_SERVICE_URL: ${ORDER_SERVICE_URL:-http://order-service:8083}
+      ORDER_SERVICE_INTERNAL_TOKEN: ${ORDER_SERVICE_INTERNAL_TOKEN:?Internal token is required}
     expose:
       - "8084"
+    depends_on:
+      - order-service
     restart: unless-stopped
 
   gateway:

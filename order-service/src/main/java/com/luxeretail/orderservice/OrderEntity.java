@@ -1,4 +1,3 @@
-
 package com.luxeretail.orderservice;
 
 import jakarta.persistence.*;
@@ -44,5 +43,9 @@ public class OrderEntity {
 
     public String getStatus() {
         return status;
+    }
+
+    public void markAsPaid() {
+        this.status = "PAID";
     }
 }

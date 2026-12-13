@@ -1,0 +1,16 @@
+{
+    "namespace":  "arn:aws:servicediscovery:ap-southeast-2:257291437210:namespace/ns-qoudoinwnkpbuswh",
+    "services":  [
+                     {
+                         "discoveryName":  "order-service",
+                         "clientAliases":  [
+                                               {
+                                                   "dnsName":  "order-service",
+                                                   "port":  8083
+                                               }
+                                           ],
+                         "portName":  "order-service-8083"
+                     }
+                 ],
+    "enabled":  true
+}
